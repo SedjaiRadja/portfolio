@@ -1,0 +1,10 @@
+{
+  "description": "Explore Radja Sedjai’s full-stack development portfolio, featuring project case studies, skills, services, and contact options in English, French, and Arabic.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
