@@ -49,9 +49,9 @@ export default function Projects() {
                   <span className="latin ms-3 font-head text-[11px] text-muted">0{i + 1} / 0{PROJECTS.length}</span>
                 </div>
                 <div className="relative overflow-hidden bg-surface2 grayscale-[.9] transition-[filter,transform] duration-700 group-hover:grayscale-0 [@media(pointer:coarse)]:grayscale-0">
-                  <div className="transition-transform duration-700 group-hover:scale-[1.03]"><Mock kind={pr.hero.kind} v={pr.hero.v} /></div>
+                  <div className="transition-transform duration-700 group-hover:scale-[1.03]"><Mock kind={pr.hero.kind} v={pr.hero.v} img={pr.hero.img} /></div>
                   {pr.id === 'allure' && (
-                    <div className="absolute bottom-0 end-0 w-[46%] translate-y-[8%] overflow-hidden rounded-ss-xl border-s border-t border-line shadow-[var(--shadow)]" aria-hidden><Mock kind="admin" v={0} /></div>
+                    <div className="absolute bottom-0 end-0 w-[46%] translate-y-[8%] overflow-hidden rounded-ss-xl border-s border-t border-line shadow-[var(--shadow)]" aria-hidden><Mock kind="admin" v={0} img={pr.shots.find((shot) => shot.group === 'admin')?.img} /></div>
                   )}
                 </div>
                 <div className="p-6 sm:p-7">

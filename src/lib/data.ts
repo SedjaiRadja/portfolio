@@ -1,74 +1,176 @@
-// ─── Editable placeholders ────────────────────────────────────────────────
-// Leave a URL empty ('') to show a "link to be added" placeholder in the UI.
 export const SOCIALS = [
-  { id: 'linkedin', label: 'LinkedIn', url: '' },
-  { id: 'github', label: 'GitHub', url: '' },
-  { id: 'mail', label: 'Email', url: '' },
-  { id: 'telegram', label: 'Telegram', url: '' },
-  { id: 'whatsapp', label: 'WhatsApp', url: '' },
-] as const
+  {
+    id: "linkedin",
+    label: "LinkedIn",
+    url: "https://www.linkedin.com/in/rajae-chaimae-sedjai-1ba8223a3",
+  },
+  { id: "github", label: "GitHub", url: "https://github.com/SedjaiRadja" },
+  { id: "mail", label: "Email", url: "mailto:sedjairadja@gmail.com" },
+  { id: "telegram", label: "Telegram", url: "https://t.me/radja_src" },
+  { id: "whatsapp", label: "WhatsApp", url: "https://wa.me/sedjairadja" },
+] as const;
 
-export const TAGLINE = '[TAGLINE TO BE ADDED LATER]'
-export const SUBMIT_ENDPOINT = '' // e.g. a Formspree / backend URL. Empty = prototype mode.
+export const TAGLINE = "Building digital experiences, from idea to reality.";
+export const SUBMIT_ENDPOINT = "";
 
-// Technology -> logo (simple-icons slug). `mono` logos are tinted to the theme.
 export const TECH: Record<string, { slug?: string; mono?: boolean }> = {
-  HTML: { slug: 'html5' },
-  CSS: { slug: 'css' },
-  JavaScript: { slug: 'javascript' },
-  React: { slug: 'react' },
-  'Next.js': { slug: 'nextdotjs', mono: true },
-  'Tailwind CSS': { slug: 'tailwindcss' },
-  'Node.js': { slug: 'nodedotjs' },
-  'Express.js': { slug: 'express', mono: true },
-  'REST APIs': {},
-  MongoDB: { slug: 'mongodb' },
-  PostgreSQL: { slug: 'postgresql' },
-  MySQL: { slug: 'mysql' },
-  Git: { slug: 'git' },
-  GitHub: { slug: 'github', mono: true },
-  Vercel: { slug: 'vercel', mono: true },
-  Render: { slug: 'render', mono: true },
-  Netlify: { slug: 'netlify' },
-  Python: { slug: 'python' },
-  C: { slug: 'c' },
-}
+  HTML: { slug: "html5" },
+  CSS: { slug: "css" },
+  JavaScript: { slug: "javascript" },
+  TypeScript: { slug: "typescript" },
+  React: { slug: "react" },
+  "Next.js": { slug: "nextdotjs", mono: true },
+  "Tailwind CSS": { slug: "tailwindcss" },
+  "Node.js": { slug: "nodedotjs" },
+  "Express.js": { slug: "express", mono: true },
+  "REST APIs": {},
+  MongoDB: { slug: "mongodb" },
+  PostgreSQL: { slug: "postgresql" },
+  MySQL: { slug: "mysql" },
+  Git: { slug: "git" },
+  GitHub: { slug: "github", mono: true },
+  "VS Code": { slug: "visualstudiocode", mono: true },
+  Vercel: { slug: "vercel", mono: true },
+  Render: { slug: "render", mono: true },
+  Netlify: { slug: "netlify" },
+  Postman: { slug: "postman" },
+  Python: { slug: "python" },
+  C: { slug: "c" },
+};
 
-export const SKILLS: { key: 'frontend' | 'backend' | 'databases' | 'tools' | 'additional'; items: { n: string; tag?: boolean }[] }[] = [
-  { key: 'frontend', items: ['HTML', 'CSS', 'JavaScript', 'React', 'Next.js', 'Tailwind CSS'].map((n) => ({ n })) },
-  { key: 'backend', items: ['Node.js', 'Express.js', 'REST APIs'].map((n) => ({ n })) },
-  { key: 'databases', items: ['MongoDB', 'PostgreSQL'].map((n) => ({ n })) },
-  { key: 'tools', items: ['Git', 'GitHub', 'Vercel', 'Render', 'Netlify'].map((n) => ({ n })) },
-  { key: 'additional', items: [{ n: 'Python' }, { n: 'C' }, { n: 'MySQL', tag: true }] },
-]
+export const SKILLS: {
+  key: "frontend" | "backend" | "databases" | "tools" | "additional";
+  items: { n: string; tag?: boolean }[];
+}[] = [
+  {
+    key: "frontend",
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+    ].map((n) => ({ n })),
+  },
+  {
+    key: "backend",
+    items: ["Node.js", "Express.js", "REST APIs"].map((n) => ({ n })),
+  },
+  {
+    key: "databases",
+    items: ["MongoDB", "PostgreSQL", "MySQL"].map((n) => ({ n })),
+  },
+  {
+    key: "tools",
+    items: ["Git", "GitHub","VS Code", "Vercel", "Render", "Netlify", "Postman"].map(
+      (n) => ({ n }),
+    ),
+  },
+  { key: "additional", items: [{ n: "Python" }, { n: "C" }] },
+];
 
-export type MockKind = 'store' | 'admin' | 'menu' | 'estate'
-export type Shot = { kind: MockKind; v: number; group?: 'storefront' | 'admin'; img?: string }
+export type MockKind = "store" | "admin" | "menu" | "estate";
+export type Shot = {
+  kind: MockKind;
+  v: number;
+  group?: "storefront" | "admin";
+  img?: string;
+};
 export type Project = {
-  id: 'allure' | 'menu' | 'velora'
-  name: string
-  stack: string[]
-  live: string
-  github: string
-  hero: Shot
-  shots: Shot[]
-}
+  id: "allure" | "menu" | "velora";
+  name: string;
+  stack: string[];
+  live: string;
+  github: string;
+  repos?: { frontend: string; dashboard: string; backend: string };
+  hero: Shot;
+  shots: Shot[];
+};
 
 export const PROJECTS: Project[] = [
   {
-    id: 'allure', name: 'Allure', stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS'],
-    live: '', github: '', hero: { kind: 'store', v: 0 },
+    id: "allure",
+    name: "Allure",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Lucide React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "HTTP-only Cookies",
+      "bcrypt",
+      "Role-Based Authorization",
+      "Cloudinary",
+    ],
+    live: "https://shop-allure.vercel.app",
+    github: "https://github.com/SedjaiRadja/ecomerce-frontend",
+    repos: {
+      frontend: "https://github.com/SedjaiRadja/ecomerce-frontend",
+      dashboard: "https://github.com/SedjaiRadja/ecomerce-dashboard",
+      backend: "https://github.com/SedjaiRadja/ecomerce-backend",
+    },
+    hero: { kind: "store", v: 0, img: "/images/projects/allure.png" },
     shots: [
-      { kind: 'store', v: 0, group: 'storefront' }, { kind: 'store', v: 1, group: 'storefront' }, { kind: 'store', v: 2, group: 'storefront' },
-      { kind: 'admin', v: 0, group: 'admin' }, { kind: 'admin', v: 1, group: 'admin' }, { kind: 'admin', v: 2, group: 'admin' },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure.png",
+      },
+      {
+        kind: "admin",
+        v: 0,
+        group: "admin",
+        img: "/images/projects/dashboard.png",
+      },
     ],
   },
   {
-    id: 'menu', name: 'Digital Menu', stack: ['React', 'Tailwind CSS', 'Vercel'],
-    live: '', github: '', hero: { kind: 'menu', v: 0 }, shots: [{ kind: 'menu', v: 0 }, { kind: 'menu', v: 1 }],
+    id: "menu",
+    name: "Digital Menu",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "GSAP",
+      "Framer Motion",
+      "Lenis",
+      "Swiper",
+      "Lucide React",
+      "Vercel",
+    ],
+    live: "https://maisonsafran.vercel.app",
+    github: "https://github.com/SedjaiRadja/restaurent-menu-digital",
+    hero: { kind: "menu", v: 0, img: "/images/projects/safran.png" },
+    shots: [{ kind: "menu", v: 0, img: "/images/projects/safran.png" }],
   },
   {
-    id: 'velora', name: 'Velora', stack: ['Next.js', 'Tailwind CSS', 'Netlify'],
-    live: '', github: '', hero: { kind: 'estate', v: 0 }, shots: [{ kind: 'estate', v: 0 }, { kind: 'estate', v: 1 }, { kind: 'estate', v: 2 }],
+    id: "velora",
+    name: "Velora",
+    stack: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Framer Motion",
+      "GSAP",
+      "Swiper",
+      "Lucide React",
+      "Radix UI",
+      "Vercel",
+    ],
+    live: "https://velora-prom.vercel.app",
+    github: "https://github.com/SedjaiRadja/siteweb-immobili-re",
+    hero: { kind: "estate", v: 0, img: "/images/projects/velora.png" },
+    shots: [{ kind: "estate", v: 0, img: "/images/projects/velora.png" }],
   },
-]
+];

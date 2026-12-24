@@ -5,6 +5,13 @@ import { Icon } from './ui'
 import { Mock } from './Mocks'
 import type { MockKind } from '../lib/data'
 
+const PROJECT_IMAGES: Record<MockKind, string> = {
+  store: '/images/projects/allure.png',
+  admin: '/images/projects/dashboard.png',
+  estate: '/images/projects/velora.png',
+  menu: '/images/projects/safran.png',
+}
+
 function Win({ kind, v, url, pos, z, depth, float, delay }: { kind: MockKind; v: number; url: string; pos: React.CSSProperties; z: number; depth: number; float: string; delay: string }) {
   return (
     <div className="absolute" style={{ ...pos, transformStyle: 'preserve-3d', transform: `translate3d(calc(var(--mx,0) * ${depth}px), calc(var(--my,0) * ${depth}px), ${z}px)` }}>
@@ -14,7 +21,7 @@ function Win({ kind, v, url, pos, z, depth, float, delay }: { kind: MockKind; v:
             <i className="size-2 rounded-full bg-[#ff5f57]/80" /><i className="size-2 rounded-full bg-[#febc2e]/80" /><i className="size-2 rounded-full bg-[#28c840]/80" />
             <span className="ms-2 flex-1 truncate rounded-md bg-surface2 px-2 py-0.5 text-[9px] text-muted">{url}</span>
           </div>
-          <Mock kind={kind} v={v} />
+          <Mock kind={kind} v={v} img={PROJECT_IMAGES[kind]} />
         </div>
       </div>
     </div>

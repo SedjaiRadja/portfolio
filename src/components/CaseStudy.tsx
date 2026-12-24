@@ -39,6 +39,9 @@ export default function CaseStudy({ id }: { id: string }) {
   const next = PROJECTS[(idx + 1) % PROJECTS.length]
   const it = t.projectItems[p.id]
   const allure = p.id === 'allure'
+  const digitalMenu = p.id === 'menu'
+  const velora = p.id === 'velora'
+  const groupedStack = allure || digitalMenu || velora
   const sf = p.shots.filter((s) => s.group === 'storefront')
   const ad = p.shots.filter((s) => s.group === 'admin')
 
@@ -55,7 +58,7 @@ export default function CaseStudy({ id }: { id: string }) {
           <h1 className="latin font-display text-5xl leading-none sm:text-7xl lg:text-8xl" dir="ltr" style={{ textAlign: 'start' }}>{p.name}</h1>
           <p className="mt-8 max-w-2xl font-head text-xl leading-relaxed sm:text-2xl">{it.intro}</p>
           <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-line pt-6 sm:grid-cols-4">
-            {[[t.case.type, it.type], [t.case.year, t.case.yearVal], [t.case.status, t.case.statusVal], [t.case.stackLabel, p.stack.slice(0, 3).join(' · ')]].map(([k, v]) => (
+            {[[t.case.type, it.type], [t.case.year, digitalMenu || velora ? it.year : t.case.yearVal], [t.case.status, digitalMenu || velora ? it.status : t.case.statusVal], [t.case.stackLabel, p.stack.slice(0, 3).join(' · ')]].map(([k, v]) => (
               <div key={k}><dt className="mb-1 font-head text-[11px] uppercase tracking-[0.14em] text-muted">{k}</dt><dd className="text-sm font-semibold">{v}</dd></div>
             ))}
           </dl>
@@ -63,30 +66,30 @@ export default function CaseStudy({ id }: { id: string }) {
         <Reveal className="mt-12">
           <div className="relative">
             <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-[var(--shadow)]"><Mock kind={p.hero.kind} v={p.hero.v} img={p.hero.img} /></div>
-            {allure && <div className="absolute -bottom-6 end-4 hidden w-[42%] overflow-hidden rounded-xl border border-line bg-surface shadow-[var(--shadow)] sm:block"><Mock kind="admin" v={0} /></div>}
+            {allure && <div className="absolute -bottom-6 end-4 hidden w-[42%] overflow-hidden rounded-xl border border-line bg-surface shadow-[var(--shadow)] sm:block"><Mock kind="admin" v={0} img={ad[0]?.img} /></div>}
           </div>
         </Reveal>
 
         {/* 2 & 3 — Overview, Role */}
         <div className="mt-28 grid gap-16 lg:grid-cols-2">
-          <Reveal><H n="01">{t.case.overview}</H><p className="leading-relaxed text-muted">{it.overview}</p></Reveal>
+          <Reveal><H n="01">{t.case.overview}</H><p className="whitespace-pre-line leading-relaxed text-muted">{it.overview}</p></Reveal>
           <Reveal delay={80}>
             <H n="02">{t.case.role}</H>
             <ul className="border-t border-line">{it.role.map((r) => <li key={r} className="flex gap-3 border-b border-line py-3.5 text-[15px]"><Icon name="check" size={16} className="mt-1 shrink-0 text-accent" />{r}</li>)}</ul>
           </Reveal>
         </div>
 
-        {/* Allure — two interfaces */}
+        {/* Allure — three repositories */}
         {allure && (
           <Reveal className="mt-28">
             <div className="rounded-3xl border border-line bg-surface p-6 sm:p-10">
               <p className="mb-3 font-head text-xs uppercase tracking-[0.18em] text-accent">Allure</p>
               <h2 className="font-display text-2xl sm:text-4xl">{t.case.two}</h2>
               <p className="mt-5 max-w-3xl leading-relaxed text-muted">{t.case.twoText}</p>
-              <div className="mt-10 grid gap-8 lg:grid-cols-2">
-                {[{ k: 'store' as const, title: t.case.storefront, text: t.case.sfText, priv: false }, { k: 'admin' as const, title: t.case.admin, text: t.case.adText, priv: true }].map((c) => (
+              <div className="mt-10 grid gap-8 lg:grid-cols-3">
+                {[{ k: 'store' as const, title: t.case.storefront, text: t.case.sfText, priv: false, img: sf[0]?.img }, { k: 'admin' as const, title: t.case.admin, text: t.case.adText, priv: true, img: ad[0]?.img }, { k: 'backend' as const, title: t.case.backendTitle, text: t.case.backendText, priv: false }].map((c) => (
                   <div key={c.k}>
-                    <div className="overflow-hidden rounded-xl border border-line"><Mock kind={c.k} v={c.k === 'store' ? 0 : 1} /></div>
+                    {c.k !== 'backend' && <div className="overflow-hidden rounded-xl border border-line"><Mock kind={c.k} v={0} img={c.img} /></div>}
                     <h3 className="mt-5 flex flex-wrap items-center gap-3 font-head text-xl">{c.title}
                       {c.priv && <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[11px] font-semibold text-muted"><Icon name="lock" size={12} />{t.case.private}</span>}
                     </h3>
@@ -101,9 +104,22 @@ export default function CaseStudy({ id }: { id: string }) {
         {/* 4 — Tech Stack */}
         <Reveal className="mt-28">
           <H n="03">{t.case.stack}</H>
-          <ul className="flex flex-wrap gap-3">
-            {p.stack.map((s) => <li key={s} className="flex items-center gap-3 rounded-xl border border-line bg-surface px-4 py-3 text-sm font-bold"><TechLogo name={s} size={24} />{s}</li>)}
-          </ul>
+          {groupedStack ? (
+            <div className="grid gap-4 sm:grid-cols-2">
+              {Object.values(allure ? t.case.techGroups : it.techGroups).map(([title, items]) => (
+                <div key={title} className="rounded-2xl border border-line bg-surface p-5">
+                  <h3 className="mb-4 font-head text-sm font-bold">{title}</h3>
+                  <ul className="flex flex-wrap gap-2">
+                    {(items as string[]).map((s) => <li key={s} className="flex items-center gap-2 rounded-lg border border-line bg-surface2 px-3 py-2 text-xs font-bold"><TechLogo name={s} size={18} />{s}</li>)}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <ul className="flex flex-wrap gap-3">
+              {p.stack.map((s) => <li key={s} className="flex items-center gap-3 rounded-xl border border-line bg-surface px-4 py-3 text-sm font-bold"><TechLogo name={s} size={24} />{s}</li>)}
+            </ul>
+          )}
         </Reveal>
 
         {/* 5 — Features */}
@@ -142,7 +158,7 @@ export default function CaseStudy({ id }: { id: string }) {
               <Reveal><h3 className="mb-5 flex flex-wrap items-center gap-3 font-head text-lg">{t.case.admin}<span className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[11px] font-semibold text-muted"><Icon name="lock" size={12} />{t.case.private}</span></h3><Gallery shots={ad} label={t.case.admin} /></Reveal>
             </div>
           ) : <Reveal><Gallery shots={p.shots} label={t.case.shot} /></Reveal>}
-          <p className="mt-6 text-xs text-muted">{t.case.placeholderNote}</p>
+          {!allure && <p className="mt-6 text-xs text-muted">{t.case.placeholderNote}</p>}
         </div>
 
         {/* 8 — Links */}
@@ -150,7 +166,13 @@ export default function CaseStudy({ id }: { id: string }) {
           <H n="07">{t.case.links}</H>
           <div className="flex flex-wrap gap-3">
             <LinkChip label={allure ? `${t.projects.live} — ${t.case.storefront}` : t.projects.live} url={p.live} note={t.case.liveNote} icon="ext" />
-            <LinkChip label={t.projects.github} url={p.github} note={t.case.ghNote} icon="github" />
+            {allure && p.repos ? (
+              <>
+                <LinkChip label={`${t.projects.github} — ${t.case.repositories[1]}`} url={p.repos.frontend} note={t.case.ghNote} icon="github" />
+                <LinkChip label={`${t.projects.github} — ${t.case.repositories[2]}`} url={p.repos.dashboard} note={t.case.ghNote} icon="github" />
+                <LinkChip label={`${t.projects.github} — ${t.case.repositories[3]}`} url={p.repos.backend} note={t.case.ghNote} icon="github" />
+              </>
+            ) : <LinkChip label={t.projects.github} url={p.github} note={t.case.ghNote} icon="github" />}
           </div>
         </Reveal>
 
