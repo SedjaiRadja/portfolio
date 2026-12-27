@@ -125,6 +125,13 @@ export const PROJECTS: Project[] = [
         group: "storefront",
         img: "/images/projects/allure.png",
       },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure2.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure3.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure4.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure5.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure6.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure7.png" },
+      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure8.png" },
       {
         kind: "admin",
         v: 0,
@@ -151,7 +158,14 @@ export const PROJECTS: Project[] = [
     live: "https://maisonsafran.vercel.app",
     github: "https://github.com/SedjaiRadja/restaurent-menu-digital",
     hero: { kind: "menu", v: 0, img: "/images/projects/safran.png" },
-    shots: [{ kind: "menu", v: 0, img: "/images/projects/safran.png" }],
+    shots: [
+      { kind: "menu", v: 0, img: "/images/projects/safran.png" },
+      { kind: "menu", v: 0, img: "/images/projects/safran2.png" },
+      { kind: "menu", v: 0, img: "/images/projects/safran3.png" },
+      { kind: "menu", v: 0, img: "/images/projects/safran4.png" },
+      { kind: "menu", v: 0, img: "/images/projects/safran5.png" },
+      { kind: "menu", v: 0, img: "/images/projects/safran6.png" },
+    ],
   },
   {
     id: "velora",
@@ -171,6 +185,12 @@ export const PROJECTS: Project[] = [
     live: "https://velora-prom.vercel.app",
     github: "https://github.com/SedjaiRadja/siteweb-immobili-re",
     hero: { kind: "estate", v: 0, img: "/images/projects/velora.png" },
-    shots: [{ kind: "estate", v: 0, img: "/images/projects/velora.png" }],
+    shots: [
+      { kind: "estate", v: 0, img: "/images/projects/velora.png" },
+      { kind: "estate", v: 0, img: "/images/projects/velora2.png" },
+      { kind: "estate", v: 0, img: "/images/projects/velora3.png" },
+      { kind: "estate", v: 0, img: "/images/projects/velora4.png" },
+      { kind: "estate", v: 0, img: "/images/projects/velora5.png" },
+    ],
   },
 ];
