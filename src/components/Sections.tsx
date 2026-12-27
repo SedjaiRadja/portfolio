@@ -15,9 +15,12 @@ export function About() {
         <div className="lg:col-span-7">
           <Reveal delay={80}>
             <p className="font-head text-xl leading-relaxed sm:text-2xl">{t.about.p1}</p>
-            <div className="mt-8 grid gap-6 text-[15px] leading-relaxed text-muted sm:grid-cols-2">
-              <p>{t.about.p2}</p><p>{t.about.p3}</p>
-            </div>
+            {(t.about.p2 || t.about.p3) && (
+              <div className="mt-8 grid gap-6 text-[15px] leading-relaxed text-muted sm:grid-cols-2">
+                {t.about.p2 && <p>{t.about.p2}</p>}
+                {t.about.p3 && <p>{t.about.p3}</p>}
+              </div>
+            )}
           </Reveal>
           <dl className="mt-12 grid grid-cols-1 border-t border-line sm:grid-cols-2">
             {t.about.facts.map(([k, v], i) => (
