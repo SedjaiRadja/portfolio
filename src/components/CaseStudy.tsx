@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useApp } from '../lib/app'
 import { PROJECTS, type Shot } from '../lib/data'
 import { Icon, LinkChip, Reveal, TechLogo } from './ui'
@@ -10,7 +10,19 @@ function H({ n, children }: { n: string; children: string }) {
 
 function Gallery({ shots, label }: { shots: Shot[]; label: string }) {
   const [i, setI] = useState(0)
+  const track = useRef<HTMLDivElement>(null)
   const cur = shots[i]
+  const select = (next: number) => {
+    setI(next)
+    requestAnimationFrame(() => {
+      const card = track.current?.children[next] as HTMLElement | undefined
+      if (card && track.current) {
+        track.current.scrollTo({ left: card.offsetLeft - track.current.offsetLeft, behavior: 'smooth' })
+      }
+    })
+  }
+  const move = (dir: -1 | 1) => select((i + dir + shots.length) % shots.length)
+
   return (
     <div>
       <div className="overflow-hidden rounded-2xl border border-line bg-surface shadow-[var(--shadow)]">
@@ -20,12 +32,20 @@ function Gallery({ shots, label }: { shots: Shot[]; label: string }) {
         </div>
         <div key={i} className="page-in"><Mock kind={cur.kind} v={cur.v} img={cur.img} /></div>
       </div>
-      <div className="mt-4 grid grid-cols-3 gap-3 sm:gap-4">
-        {shots.map((s, k) => (
-          <button key={k} onClick={() => setI(k)} aria-label={`${label} ${k + 1}`} aria-current={k === i} className={`overflow-hidden rounded-xl border-2 transition-all duration-300 ${k === i ? 'border-accent' : 'border-line opacity-60 grayscale hover:opacity-100 hover:grayscale-0'}`}>
-            <Mock kind={s.kind} v={s.v} img={s.img} />
-          </button>
-        ))}
+      <div className="mt-4 flex items-center gap-3">
+        <button type="button" onClick={() => move(-1)} aria-label="Previous image" className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-fg transition-colors hover:border-accent hover:text-accent active:scale-95">
+          <Icon name="arrow" size={16} className="rotate-180 rtl:rotate-0" />
+        </button>
+        <div ref={track} dir="ltr" className="no-scrollbar flex min-w-0 flex-1 snap-x snap-mandatory flex-nowrap gap-3 overflow-x-auto scroll-smooth sm:gap-4">
+          {shots.map((s, k) => (
+            <button key={k} type="button" onClick={() => select(k)} aria-label={`${label} ${k + 1}`} aria-current={k === i} className={`w-full shrink-0 snap-start overflow-hidden rounded-xl border-2 transition-all duration-300 sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] ${k === i ? 'border-accent' : 'border-line opacity-60 grayscale hover:opacity-100 hover:grayscale-0'}`}>
+              <Mock kind={s.kind} v={s.v} img={s.img} />
+            </button>
+          ))}
+        </div>
+        <button type="button" onClick={() => move(1)} aria-label="Next image" className="inline-flex size-10 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-fg transition-colors hover:border-accent hover:text-accent active:scale-95">
+          <Icon name="arrow" size={16} className="rtl:rotate-180" />
+        </button>
       </div>
     </div>
   )
