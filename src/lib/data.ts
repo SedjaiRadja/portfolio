@@ -11,7 +11,6 @@ export const SOCIALS = [
 ] as const;
 
 export const TAGLINE = "Building digital experiences, from idea to reality.";
-export const SUBMIT_ENDPOINT = "";
 
 export const TECH: Record<string, { slug?: string; mono?: boolean }> = {
   HTML: { slug: "html5" },
