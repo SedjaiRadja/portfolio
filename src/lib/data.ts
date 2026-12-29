@@ -63,9 +63,15 @@ export const SKILLS: {
   },
   {
     key: "tools",
-    items: ["Git", "GitHub","VS Code", "Vercel", "Render", "Netlify", "Postman"].map(
-      (n) => ({ n }),
-    ),
+    items: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Vercel",
+      "Render",
+      "Netlify",
+      "Postman",
+    ].map((n) => ({ n })),
   },
   { key: "additional", items: [{ n: "Python" }, { n: "C" }] },
 ];
@@ -124,13 +130,48 @@ export const PROJECTS: Project[] = [
         group: "storefront",
         img: "/images/projects/allure.png",
       },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure2.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure3.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure4.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure5.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure6.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure7.png" },
-      { kind: "store", v: 0, group: "storefront", img: "/images/projects/allure8.png" },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure2.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure3.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure4.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure5.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure6.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure7.png",
+      },
+      {
+        kind: "store",
+        v: 0,
+        group: "storefront",
+        img: "/images/projects/allure8.png",
+      },
       {
         kind: "admin",
         v: 0,
@@ -141,7 +182,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "menu",
-    name: "Digital Menu",
+    name: "Safran",
     stack: [
       "Next.js",
       "React",

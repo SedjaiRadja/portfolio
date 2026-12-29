@@ -236,12 +236,12 @@ const en = {
       ],
     },
     menu: {
-      type: "Restaurant · Web App",
+      type: "Restaurant · Digital Menu",
       desc: "A modern, responsive restaurant website for browsing menu categories and dishes.",
       intro:
-        "Digital Menu is a modern, responsive restaurant website designed to provide an elegant and accessible online menu experience.",
+        "Safran is a modern, responsive restaurant website designed to provide an elegant and accessible online menu experience.",
       overview:
-        "Digital Menu is a modern, responsive restaurant website designed to provide an elegant and accessible online menu experience. It allows visitors to explore food categories, discover dishes, and access restaurant information through a clean and interactive interface. Built with a focus on mobile responsiveness, smooth animations, and intuitive navigation.",
+        "Safran is a modern, responsive restaurant website designed to provide an elegant and accessible online menu experience. It allows visitors to explore food categories, discover dishes, and access restaurant information through a clean and interactive interface. Built with a focus on mobile responsiveness, smooth animations, and intuitive navigation.",
       role: [
         "Designed the visual interface and user experience.",
         "Developed the responsive frontend using Next.js and TypeScript.",
@@ -615,12 +615,12 @@ const fr: Dict = {
       ],
     },
     menu: {
-      type: "Restaurant · Application web",
+      type: "Restaurant · Menu digital",
       desc: "Un site de restaurant moderne et responsive pour consulter les catégories et les plats du menu.",
       intro:
-        "Digital Menu est un site web de restaurant moderne et responsive, conçu pour offrir une expérience de consultation du menu en ligne élégante et accessible.",
+        "Safran est un site de restaurant moderne et responsive, conçu pour offrir une consultation du menu en ligne élégante et accessible.",
       overview:
-        "Digital Menu est un site web de restaurant moderne et responsive, conçu pour offrir une expérience de consultation du menu en ligne élégante et accessible. Il permet aux visiteurs de découvrir les différentes catégories de plats, de consulter les propositions du restaurant et d'accéder à ses informations à travers une interface claire et interactive. Le projet met l'accent sur l'adaptation aux appareils mobiles, les animations fluides et une navigation intuitive.",
+        "Safran est un site de restaurant moderne et responsive, conçu pour offrir une consultation du menu en ligne élégante et accessible. Il permet aux visiteurs de découvrir les catégories de plats et d'accéder aux informations du restaurant à travers une interface claire et interactive. Le projet met l'accent sur l'adaptation aux appareils mobiles, les animations fluides et une navigation intuitive.",
       role: [
         "Conception de l'interface visuelle et de l'expérience utilisateur.",
         "Développement du frontend responsive avec Next.js et TypeScript.",
@@ -983,12 +983,12 @@ const ar: Dict = {
       ],
     },
     menu: {
-      type: "مطعم · تطبيق ويب",
-      desc: "موقع مطعم حديث ومتجاوب لتصفح فئات وقائمة الطعام والأطباق.",
+      type: "مطعم · قائمة طعام رقمية",
+      desc: "موقع حديث ومتجاوب لمطعم Safran، لتصفح أصناف قائمة الطعام وأطباقها.",
       intro:
-        "Digital Menu هو موقع إلكتروني حديث ومتجاوب خاص بالمطاعم، يهدف إلى توفير تجربة أنيقة وسهلة لتصفح قائمة الطعام عبر الإنترنت.",
+        "Safran موقع حديث ومتجاوب لمطعم، يوفّر تجربة أنيقة وسهلة لتصفح قائمة الطعام عبر الإنترنت.",
       overview:
-        "Digital Menu هو موقع إلكتروني حديث ومتجاوب خاص بالمطاعم، يهدف إلى توفير تجربة أنيقة وسهلة لتصفح قائمة الطعام عبر الإنترنت. يتيح للزوار استكشاف أصناف الطعام والتعرف على الأطباق المختلفة والاطلاع على معلومات المطعم من خلال واجهة واضحة وتفاعلية. يركز المشروع على التوافق مع الأجهزة المحمولة وسلاسة الحركات وسهولة التنقل.",
+        "Safran موقع حديث ومتجاوب لمطعم، يوفّر تجربة أنيقة وسهلة لتصفح قائمة الطعام عبر الإنترنت.\n\nيتيح للزوار استكشاف أصناف الطعام والتعرف على الأطباق والاطلاع على معلومات المطعم من خلال واجهة واضحة وتفاعلية.\n\nيركز المشروع على التوافق مع الهواتف وسلاسة الحركات وسهولة التنقل.",
       role: [
         "تصميم الواجهة البصرية وتجربة المستخدم.",
         "تطوير الواجهة الأمامية المتجاوبة باستخدام Next.js وTypeScript.",
