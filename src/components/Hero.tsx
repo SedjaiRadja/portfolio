@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import { useApp } from "../lib/app";
-import { TAGLINE } from "../lib/data";
 import { Icon } from "./ui";
 import { Mock } from "./Mocks";
 import type { MockKind } from "../lib/data";
@@ -92,7 +91,7 @@ export default function Hero() {
     stage.current!.style.setProperty("--mx", "0");
     stage.current!.style.setProperty("--my", "0");
   };
-  const name = rtl ? "سجعي رجاء" : "Sedjai Radja";
+  const name = rtl ? "رجاء سجعي" : "Sedjai Radja";
   const side = rtl ? "insetInlineEnd" : "insetInlineStart";
   const sideO = rtl ? "insetInlineStart" : "insetInlineEnd";
 
@@ -139,7 +138,7 @@ export default function Hero() {
             {t.hero.role}
           </p>
           <p className="mt-4 max-w-md border-s border-line ps-4 text-base text-muted">
-            {TAGLINE}
+            {t.hero.tagline}
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-5">
             <button
@@ -156,9 +155,6 @@ export default function Hero() {
             <span className="flex items-center gap-2 text-xs text-muted">
               <Icon name="pin" size={14} />
               {t.hero.based}
-              <span className="latin opacity-60" dir="ltr">
-                · 35.69°N 0.63°W
-              </span>
             </span>
           </div>
         </div>
