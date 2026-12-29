@@ -13,6 +13,7 @@ const en = {
     language: "Language",
   },
   hero: {
+    name: "Sedjai Radja",
     available: "Available for Freelance Projects",
     role: "Full Stack Developer",
     cta: "View My Work",
@@ -97,7 +98,7 @@ const en = {
     placeholderLink: "placeholder link",
   },
   footer: {
-    desc: "Full Stack Developer based in Oran, Algeria. Building thoughtful web applications for freelance and professional projects.",
+    desc: "Full Stack Developer based in Oran, Algeria. I build thoughtful web applications for freelance and professional projects.",
     rights: "All rights reserved.",
     top: "Back to top",
     nav: "Navigate",
@@ -391,6 +392,7 @@ const fr: Dict = {
     language: "Langue",
   },
   hero: {
+    name: "Sedjai Radja",
     available: "Disponible pour des projets freelance",
     role: "Développeur Full Stack",
     cta: "Voir mes projets",
@@ -475,7 +477,7 @@ const fr: Dict = {
     placeholderLink: "lien provisoire",
   },
   footer: {
-    desc: "Développeur Full Stack basé à Oran, en Algérie. Je conçois des applications web soignées pour des projets freelance et professionnels.",
+    desc: "Développeuse Full Stack basée à Oran, en Algérie. Je conçois des applications web soignées pour des projets freelance et professionnels.",
     rights: "Tous droits réservés.",
     top: "Retour en haut",
     nav: "Navigation",
@@ -552,12 +554,12 @@ const fr: Dict = {
       overview:
         "Allure est une application e-commerce full-stack répartie entre trois dépôts distincts : une boutique destinée aux clients, un tableau de bord d'administration et une API REST backend.\n\nLa boutique propose une expérience d'achat complète, de la découverte des produits jusqu'au paiement et à la création des commandes. Le tableau de bord fournit les outils nécessaires à la gestion du magasin, tandis que le backend gère la logique métier, l'authentification, les données et la communication entre les deux interfaces.\n\nChaque partie est développée indépendamment mais reliée à un backend centralisé et à une base de données MongoDB.",
       role: [
-        "Conçu et développé la boutique destinée aux clients.",
-        "Développé un tableau de bord d'administration distinct.",
-        "Conçu le backend REST avec Node.js et Express.js.",
-        "Mis en place l'authentification et l'autorisation par rôles.",
-        "Conçu et administré les modèles de données MongoDB.",
-        "Intégré les opérations frontend aux endpoints de l'API backend.",
+        "Conçue et développée la boutique destinée aux clients.",
+        "Développée un tableau de bord d'administration distinct.",
+        "Conçue le backend REST avec Node.js et Express.js.",
+        "Mise en place l'authentification et l'autorisation par rôles.",
+        "Conçue et administrée les modèles de données MongoDB.",
+        "Intégrée les opérations frontend aux endpoints de l'API backend.",
         "Mis en place la gestion des images produits avec Cloudinary.",
       ],
       features: [
@@ -760,8 +762,9 @@ const ar: Dict = {
     language: "اللغة",
   },
   hero: {
-    available: "متاح لمشاريع العمل الحر",
-    role: "مطوّر Full Stack",
+    name: " رجاء سجعي",
+    available: "متاحة لمشاريع العمل الحر",
+    role: "مطوّرة Full Stack",
     cta: "اطّلع على أعمالي",
     based: "وهران، الجزائر",
   },
@@ -791,7 +794,7 @@ const ar: Dict = {
   },
   skills: {
     eyebrow: "03 — الأدوات",
-    title: "المهارات التقنية والتقنيات",
+    title: " المهارات والتقنيات",
     hint: "مرّر المؤشر أو ركّز أو المس الشعار لرؤية اسمه.",
     cats: {
       frontend: "الواجهة الأمامية",
@@ -844,11 +847,11 @@ const ar: Dict = {
     placeholderLink: "رابط مؤقت",
   },
   footer: {
-    desc: "مطوّر Full Stack مقيم في وهران، الجزائر. أبني تطبيقات ويب متقنة لمشاريع العمل الحر والمشاريع المهنية.",
+    desc: "مطوّرة Full Stack مقيمة في وهران، الجزائر. أبني تطبيقات ويب متقنة لمشاريع العمل الحر والمشاريع المهنية.",
     rights: "جميع الحقوق محفوظة.",
     top: "العودة إلى الأعلى",
     nav: "التنقل",
-    social: "تابعني",
+    social: "تواصل معي",
   },
   case: {
     back: "كل المشاريع",
@@ -869,20 +872,20 @@ const ar: Dict = {
     statusVal: "مكتمل — لم تُنشر لوحة التحكم الإدارية علنًا",
     shot: "معاينة",
     placeholderNote: "لقطات شاشة من المشروع.",
-    storefront: "واجهة المتجر",
+    storefront: "المتجر الإلكتروني",
     admin: "لوحة التحكم الإدارية",
-    private: "خاصة — بلا وصول عام",
+    private: "خاصة — غير متاحة للعموم",
     next: "المشروع التالي",
-    two: "ثلاث مستودعات، تطبيق تجارة إلكترونية واحد",
+    two: "ثلاثة أجزاء، تطبيق تجارة إلكترونية واحد",
     twoText:
-      "صُمّم Allure ضمن ثلاث قواعد برمجية مستقلة، لكل منها مسؤولية محددة ضمن التطبيق. تمتلك واجهة المتجر ولوحة الإدارة واجهات أمامية منفصلة، بينما توفّر الواجهة الخلفية خدمات API مشتركة وإدارة للبيانات.",
+      "يتكوّن Allure من ثلاثة أجزاء برمجية مستقلة، لكل منها مسؤولية محددة. للمتجر ولوحة التحكم واجهتان أماميتان منفصلتان، بينما توفّر الواجهة الخلفية خدمات API المشتركة وإدارة البيانات.",
     sfText:
-      "موقع تجارة إلكترونية متجاوب مبني للعملاء لتصفح المنتجات واستكشاف الفئات وإدارة حساباتهم وإضافة العناصر إلى سلة الشراء وإكمال الدفع بمعلومات الشحن.",
+      "متجر إلكتروني متجاوب يتيح للعملاء تصفح المنتجات واستكشاف الفئات، وإدارة حساباتهم، وإضافة المنتجات إلى سلة التسوق، وإتمام الطلب مع إدخال معلومات الشحن.",
     adText:
-      "واجهة إدارية منفصلة مصممة لإدارة منصة التجارة الإلكترونية، وتشمل إدارة المنتجات والفئات والمستخدمين والطلبات وعمليات المتجر.",
-    backendTitle: "الواجهة الخلفية وواجهة REST API",
+      "واجهة منفصلة لإدارة منصة التجارة الإلكترونية، تشمل المنتجات والفئات والمستخدمين والطلبات وعمليات المتجر.",
+    backendTitle: "الواجهة الخلفية (REST API)",
     backendText:
-      "واجهة REST API مركزية مسؤولة عن المصادقة والتفويض والمنطق التجاري وعمليات قاعدة البيانات وإدارة الصور والتواصل مع تطبيقي الواجهة الأمامية.",
+      "واجهة REST API مركزية تتولى المصادقة وتحديد الصلاحيات ومنطق الأعمال وعمليات قاعدة البيانات وإدارة الصور، إضافة إلى التواصل مع الواجهتين الأماميتين.",
     techGroups: {
       frontend: [
         "الواجهة الأمامية",
@@ -924,61 +927,58 @@ const ar: Dict = {
       type: "تجارة إلكترونية · تطوير Full-Stack",
       desc: "تطبيق تجارة إلكترونية متكامل بواجهة متجر للعملاء ولوحة إدارة وواجهة خلفية REST API.",
       intro:
-        "تطبيق Allure للتجارة الإلكترونية مبني بتقنيات Full-Stack عبر ثلاثة مستودعات مستقلة: واجهة متجر موجهة للعملاء، ولوحة إدارة، وواجهة خلفية REST API.",
+        "Allure تطبيق متكامل للتجارة الإلكترونية (Full-Stack)، يتكوّن من ثلاثة أجزاء مستقلة: متجر إلكتروني للعملاء، ولوحة تحكم للإدارة، وواجهة خلفية تعتمد REST API.",
       overview:
-        "تطبيق Allure للتجارة الإلكترونية مبني بتقنيات Full-Stack عبر ثلاثة مستودعات مستقلة: واجهة متجر موجهة للعملاء، ولوحة إدارة، وواجهة خلفية REST API.\n\nتوفر واجهة المتجر تجربة تسوق متكاملة تبدأ من اكتشاف المنتجات وصولًا إلى الدفع وإنشاء الطلبات. وتوفر لوحة الإدارة أدوات لإدارة المتجر، بينما تتولى الواجهة الخلفية منطق الأعمال والمصادقة وإدارة البيانات والتواصل بين الواجهتين.\n\nيُطوّر كل جزء بصورة مستقلة، ويكون متصلًا بواجهة خلفية مركزية وقاعدة بيانات MongoDB.",
+        "Allure تطبيق متكامل للتجارة الإلكترونية (Full-Stack)، يتكوّن من ثلاثة أجزاء مستقلة: متجر إلكتروني للعملاء، ولوحة تحكم للإدارة، وواجهة خلفية تعتمد REST API.\n\nيوفّر المتجر تجربة تسوق متكاملة، تبدأ من اكتشاف المنتجات وتنتهي بالدفع وإنشاء الطلب. وتتيح لوحة التحكم إدارة المتجر، بينما تتولى الواجهة الخلفية منطق الأعمال والمصادقة وإدارة البيانات والربط بين الواجهتين.\n\nطُوِّر كل جزء بشكل مستقل، وترتبط الواجهتان بواجهة خلفية مركزية متصلة بقاعدة بيانات MongoDB.",
       role: [
-        "تصميم وتطوير واجهة المتجر الموجهة للعملاء.",
-        "تطوير لوحة إدارة منفصلة.",
-        "بناء واجهة REST API خلفية باستخدام Node.js وExpress.js.",
-        "تنفيذ المصادقة والتفويض حسب الأدوار.",
-        "تصميم وإدارة نماذج بيانات MongoDB.",
-        "ربط عمليات الواجهة الأمامية بنقاط نهاية API الخلفية.",
-        "تنفيذ إدارة صور المنتجات باستخدام Cloudinary.",
+        "تصميم وتطوير المتجر الإلكتروني الموجّه للعملاء.",
+        "تطوير لوحة تحكم إدارية منفصلة.",
+        "بناء الواجهة الخلفية (REST API) باستخدام Node.js وExpress.js.",
+        "تنفيذ المصادقة وتحديد الصلاحيات حسب الأدوار.",
+        "تصميم وإدارة نماذج البيانات في MongoDB.",
+        "ربط الواجهات الأمامية بنقاط API في الواجهة الخلفية.",
+        "إدارة صور المنتجات باستخدام Cloudinary.",
       ],
       features: [
         [
           "كتالوج المنتجات",
-          "تصفح المنتجات والفئات وقوائم المنتجات وصفحات تفاصيل المنتجات.",
+          "تصفح الفئات وقوائم المنتجات وصفحات تفاصيل كل منتج.",
         ],
-        ["تجربة التسوق", "سلة الشراء والدفع ومعلومات الشحن وإنشاء الطلبات."],
+        ["تجربة التسوق", "سلة التسوق ومعلومات الشحن والدفع وإنشاء الطلبات."],
         [
-          "مصادقة المستخدم",
-          "التسجيل وتسجيل الدخول وتسجيل الخروج وإدارة الحساب والمصادقة المعتمدة على الرموز.",
+          "مصادقة المستخدمين",
+          "إنشاء حساب وتسجيل الدخول والخروج وإدارة الحساب، مع مصادقة تعتمد على الرموز (Tokens).",
         ],
         [
           "إدارة المتجر",
-          "إدارة المنتجات والفئات والمستخدمين والطلبات عبر لوحة مخصصة.",
+          "إدارة المنتجات والفئات والمستخدمين والطلبات عبر لوحة تحكم مخصصة.",
         ],
-        [
-          "التحكم في الوصول حسب الأدوار",
-          "حماية مسارات API وتحديد صلاحيات الإدارة.",
-        ],
+        ["صلاحيات حسب الأدوار", "حماية مسارات API وتحديد صلاحيات الإدارة."],
         ["إدارة الصور", "دمج Cloudinary لتخزين صور المنتجات وإدارتها."],
         [
-          "إحصاءات لوحة التحكم",
-          "نقاط API مخصصة لتوفير بيانات وإحصاءات إدارية.",
+          "إحصائيات لوحة التحكم",
+          "نقاط API مخصصة لعرض بيانات المتجر وإحصائياته.",
         ],
         [
           "واجهات متجاوبة",
-          "واجهات متجاوبة للمتجر والإدارة مبنية بتقنيات حديثة للواجهات الأمامية.",
+          "متجر ولوحة تحكم يتأقلمان مع مختلف أحجام الشاشات، بتقنيات حديثة.",
         ],
       ],
       challenges: [
         [
           "التحدي 01 — فصل مسؤوليات التطبيق",
-          "بناء ثلاث قواعد برمجية مستقلة مع الحفاظ على وضوح مسؤوليات كل منها.",
-          "تنظيم التطبيق في مستودعات منفصلة للواجهة الأمامية ولوحة الإدارة والواجهة الخلفية، مع استخدام REST API كطبقة اتصال مشتركة.",
+          "بناء ثلاثة أجزاء برمجية مستقلة، مع الحفاظ على وضوح مسؤولية كل منها.",
+          "تقسيم التطبيق إلى مستودعات منفصلة للمتجر ولوحة التحكم والواجهة الخلفية، مع استخدام REST API كطبقة اتصال مشتركة.",
         ],
         [
           "التحدي 02 — المصادقة والتحكم في الوصول",
-          "إدارة المصادقة عبر عمليات العملاء والإدارة.",
-          "تنفيذ رموز JWT للوصول والتحديث، وHTTP-only Cookies، وتشفير كلمات المرور، والمسارات المحمية، والتفويض حسب الأدوار.",
+          "إدارة المصادقة في عمليات العملاء والإدارة.",
+          "استخدام رموز JWT (الوصول والتحديث) وHTTP-only Cookies، مع تشفير كلمات المرور وحماية المسارات وتحديد الصلاحيات حسب الأدوار.",
         ],
         [
-          "التحدي 03 — إدارة بيانات التطبيق المشتركة",
-          "الحفاظ على اتساق عمليات المنتجات والمستخدمين والسلة والطلبات عبر التطبيق.",
-          "استخدام MongoDB مع نماذج Mongoose ونقاط API مركزية لمعالجة عمليات البيانات.",
+          "التحدي 03 — إدارة البيانات المشتركة",
+          "الحفاظ على اتساق بيانات المنتجات والمستخدمين وسلة التسوق والطلبات في كامل التطبيق.",
+          "استخدام MongoDB مع نماذج Mongoose، ومعالجة البيانات عبر نقاط API مركزية.",
         ],
       ],
     },
