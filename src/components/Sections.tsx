@@ -42,7 +42,7 @@ function Tile({ name, tag }: { name: string; tag?: boolean }) {
   return (
     <button onClick={() => setOn((o) => !o)} onBlur={() => setOn(false)} aria-label={name} aria-pressed={on} className="group relative flex size-[84px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-line bg-surface transition-all duration-300 hover:-translate-y-1 hover:border-accent focus-visible:border-accent sm:size-24">
       <span className={`transition-all duration-300 group-hover:-translate-y-2.5 group-focus-visible:-translate-y-2.5 ${on ? '-translate-y-2.5' : ''}`}>
-        <span className={`block grayscale transition-[filter] duration-300 group-hover:grayscale-0 group-focus-visible:grayscale-0 ${on ? '!grayscale-0' : ''}`}><TechLogo name={name} size={32} /></span>
+        <TechLogo name={name} size={32} />
       </span>
       <span className={`absolute inset-x-1 bottom-2 truncate text-center text-[10px] font-bold opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 ${on ? 'translate-y-0 opacity-100' : 'translate-y-2'}`}>{name}</span>
       {tag && <span className="absolute end-1.5 top-1.5 rounded bg-surface2 px-1 text-[8px] font-bold uppercase text-muted">{t.skills.coursework}</span>}

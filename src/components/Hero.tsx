@@ -40,7 +40,7 @@ function Win({
       }}
     >
       <div className={`${float} group`} style={{ animationDelay: delay }}>
-        <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-[var(--shadow)] grayscale-[.85] transition-[filter] duration-500 hover:grayscale-0 [@media(pointer:coarse)]:grayscale-[.3]">
+        <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-[var(--shadow)]">
           <div
             className="flex items-center gap-1.5 border-b border-line bg-surface px-3 py-2"
             dir="ltr"

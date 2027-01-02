@@ -16,6 +16,15 @@ export function Monogram({ size = 36 }: { size?: number }) {
   )
 }
 
+function NavLogo({ size = 36 }: { size?: number }) {
+  const { theme } = useApp()
+  return (
+    <span className="inline-flex items-center justify-center overflow-hidden rounded-[10px] border border-line bg-surface" style={{ width: size, height: size }} dir="ltr">
+      <img src={theme === 'dark' ? '/logo-white.png' : '/logo-black.png'} alt="" width={size} height={size} className="size-full object-contain" />
+    </span>
+  )
+}
+
 export default function Nav() {
   const { t, lang, setLang, theme, toggleTheme, route, goSection } = useApp()
   const [scrolled, setScrolled] = useState(false)
@@ -49,7 +58,7 @@ export default function Nav() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
       <nav aria-label="Main" className={`mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-2xl border px-3 py-2 transition-all duration-300 sm:px-4 ${scrolled || open ? 'border-line bg-surface/80 shadow-[var(--shadow)] backdrop-blur-xl' : 'border-transparent bg-transparent'}`}>
-        <a href="#/" onClick={(e) => { e.preventDefault(); go('home') }} aria-label="Radja Sedjai — Home"><Monogram /></a>
+        <a href="#/" onClick={(e) => { e.preventDefault(); go('home') }} aria-label="Radja Sedjai — Home"><NavLogo /></a>
 
         <ul className="hidden items-center gap-1 lg:flex">
           {SECTIONS.map((s) => {

@@ -12,29 +12,30 @@ export const SOCIALS = [
 
 export const TAGLINE = "Building digital experiences, from idea to reality.";
 
-export const TECH: Record<string, { slug?: string; mono?: boolean }> = {
+export const TECH: Record<string, { slug?: string; image?: string }> = {
   HTML: { slug: "html5" },
   CSS: { slug: "css" },
   JavaScript: { slug: "javascript" },
   TypeScript: { slug: "typescript" },
   React: { slug: "react" },
-  "Next.js": { slug: "nextdotjs", mono: true },
+  "Next.js": { slug: "nextdotjs" },
   "Tailwind CSS": { slug: "tailwindcss" },
   "Node.js": { slug: "nodedotjs" },
-  "Express.js": { slug: "express", mono: true },
-  "REST APIs": {},
+  "Express.js": { slug: "express" },
+  "REST API": {},
   MongoDB: { slug: "mongodb" },
   PostgreSQL: { slug: "postgresql" },
   MySQL: { slug: "mysql" },
   Git: { slug: "git" },
-  GitHub: { slug: "github", mono: true },
-  "VS Code": { slug: "visualstudiocode", mono: true },
-  Vercel: { slug: "vercel", mono: true },
-  Render: { slug: "render", mono: true },
+  GitHub: { slug: "github" },
+  "VS Code": { image: "/vscode.svg" },
+  Vercel: { slug: "vercel" },
+  Render: { slug: "render" },
   Netlify: { slug: "netlify" },
   Postman: { slug: "postman" },
   Python: { slug: "python" },
   C: { slug: "c" },
+  Java: { image: "/java.svg" },
 };
 
 export const SKILLS: {
@@ -55,7 +56,7 @@ export const SKILLS: {
   },
   {
     key: "backend",
-    items: ["Node.js", "Express.js", "REST APIs"].map((n) => ({ n })),
+    items: ["Node.js", "Express.js", "REST API"].map((n) => ({ n })),
   },
   {
     key: "databases",
@@ -73,7 +74,7 @@ export const SKILLS: {
       "Postman",
     ].map((n) => ({ n })),
   },
-  { key: "additional", items: [{ n: "Python" }, { n: "C" }] },
+  { key: "additional", items: [{ n: "Python" }, { n: "C" }, { n: "Java" }] },
 ];
 
 export type MockKind = "store" | "admin" | "menu" | "estate";

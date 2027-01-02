@@ -38,7 +38,7 @@ function Gallery({ shots, label }: { shots: Shot[]; label: string }) {
         </button>
         <div ref={track} dir="ltr" className="no-scrollbar flex min-w-0 flex-1 snap-x snap-mandatory flex-nowrap gap-3 overflow-x-auto scroll-smooth sm:gap-4">
           {shots.map((s, k) => (
-            <button key={k} type="button" onClick={() => select(k)} aria-label={`${label} ${k + 1}`} aria-current={k === i} className={`w-full shrink-0 snap-start overflow-hidden rounded-xl border-2 transition-all duration-300 sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] ${k === i ? 'border-accent' : 'border-line opacity-60 grayscale hover:opacity-100 hover:grayscale-0'}`}>
+            <button key={k} type="button" onClick={() => select(k)} aria-label={`${label} ${k + 1}`} aria-current={k === i} className={`w-full shrink-0 snap-start overflow-hidden rounded-xl border-2 transition-all duration-300 sm:w-[calc((100%-1rem)/2)] lg:w-[calc((100%-2rem)/3)] ${k === i ? 'border-accent' : 'border-line opacity-60 hover:opacity-100'}`}>
               <Mock kind={s.kind} v={s.v} img={s.img} />
             </button>
           ))}

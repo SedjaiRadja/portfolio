@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-12 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-6 text-xs text-muted">
-          <p>© {new Date().getFullYear()} <span className="latin" dir="ltr">Radja Sedjai</span>. {t.footer.rights}</p>
+          <p><span className="latin" dir="ltr">© 2027 Radja Sedjai</span></p>
           <p className="latin" dir="ltr">Oran, DZ</p>
         </div>
       </div>

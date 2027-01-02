@@ -56,15 +56,15 @@ export function Icon({ name, size = 20, className = '', stroke = 1.6 }: { name: 
 export function TechLogo({ name, size = 28, className = '' }: { name: string; size?: number; className?: string }) {
   const [failed, setFailed] = useState(false)
   const info = TECH[name] || {}
-  if (!info.slug || failed) {
+  if ((!info.slug && !info.image) || failed) {
     return (
       <span className={`inline-flex items-center justify-center rounded-md border border-line bg-surface2 font-head text-[10px] font-semibold text-muted ${className}`} style={{ width: size, height: size }}>
-        {name === 'REST APIs' ? 'API' : name.slice(0, 2)}
+        {name === 'REST API' ? 'API' : name.slice(0, 2)}
       </span>
     )
   }
-  const src = `https://cdn.simpleicons.org/${info.slug}${info.mono ? '/18181B' : ''}`
-  return <img src={src} alt="" width={size} height={size} loading="lazy" onError={() => setFailed(true)} className={`${info.mono ? 'dark:invert' : ''} ${className}`} style={{ width: size, height: size }} />
+  const src = info.image || `https://cdn.simpleicons.org/${info.slug}`
+  return <img src={src} alt="" width={size} height={size} loading="lazy" onError={() => setFailed(true)} className={className} style={{ width: size, height: size }} />
 }
 
 /** Renders a fixed 800×500 canvas scaled to its container width. */

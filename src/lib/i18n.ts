@@ -15,7 +15,7 @@ const en = {
   hero: {
     name: "Sedjai Radja",
     available: "Available for Freelance Projects",
-    role: "Full Stack Developer",
+    role: "Full Stack Web Developer",
     tagline: "Building digital experiences, from idea to reality.",
     cta: "View My Work",
     based: "Oran, Algeria",
@@ -100,7 +100,6 @@ const en = {
   },
   footer: {
     desc: "Full Stack Developer based in Oran, Algeria. I build thoughtful web applications for freelance and professional projects.",
-    rights: "All rights reserved.",
     top: "Back to top",
     nav: "Navigate",
     social: "Elsewhere",
@@ -395,7 +394,7 @@ const fr: Dict = {
   hero: {
     name: "Sedjai Radja",
     available: "Disponible pour des projets freelance",
-    role: "Développeur Full Stack",
+    role: "Développeuse Web Full Stack",
     tagline: "Créer des expériences numériques, de l'idée à la réalité.",
     cta: "Voir mes projets",
     based: "Oran, Algérie",
@@ -480,7 +479,6 @@ const fr: Dict = {
   },
   footer: {
     desc: "Développeuse Full Stack basée à Oran, en Algérie. Je conçois des applications web soignées pour des projets freelance et professionnels.",
-    rights: "Tous droits réservés.",
     top: "Retour en haut",
     nav: "Navigation",
     social: "Ailleurs",
@@ -766,7 +764,7 @@ const ar: Dict = {
   hero: {
     name: " رجاء سجعي",
     available: "متاحة لمشاريع العمل الحر",
-    role: "مطوّرة Full Stack",
+    role: "مطوّرة ويب Full Stack",
     tagline: "من فكرة إلى منتج رقمي متكامل.",
     cta: "اطّلع على أعمالي",
     based: "وهران، الجزائر",
@@ -850,8 +848,7 @@ const ar: Dict = {
     placeholderLink: "رابط مؤقت",
   },
   footer: {
-    desc: "مطوّرة Full Stack مقيمة في وهران، الجزائر. أبني تطبيقات ويب متقنة لمشاريع العمل الحر والمشاريع المهنية.",
-    rights: "جميع الحقوق محفوظة.",
+    desc: "مطوّرة ويب Full Stack مقيمة في وهران، الجزائر. أبني تطبيقات ويب متقنة لمشاريع العمل الحر والمشاريع المهنية.",
     top: "العودة إلى الأعلى",
     nav: "التنقل",
     social: "تواصل معي",
